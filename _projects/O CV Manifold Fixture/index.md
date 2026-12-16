@@ -6,5 +6,5 @@ skills:
 - 3D Modeling
 - Tolerance Analysis
 - Sheet Metal Manufacturing
-main-image: 
+main-image: /55712123026_71b6940c48_w.jpg
 ---
