@@ -9,5 +9,5 @@ skills:
 - Stress Analysis (FEA)
 - Ergonomic & Tool Access Analysis
 - Degrees of Freedom Management
-main-image:
+main-image: /Screenshot 2026-12-17 133331.png
 ---
