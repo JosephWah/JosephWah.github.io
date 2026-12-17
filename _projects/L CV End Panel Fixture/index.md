@@ -13,5 +13,5 @@ skills:
 - Kinematic Mechanism Design
 - Material Selection
 - DFMA
-main-image:
+main-image: /55711358657_c4645d5831_w.png
 ---
