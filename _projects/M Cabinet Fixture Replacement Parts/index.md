@@ -7,5 +7,5 @@ skills:
 - Tolerance Analysis
 - Thermal Analysis (FEA)
 - Ergonomic Analysis
-main-image: /55712125041_f53ff95cdb_w(1).png
+main-image: /55712125041_f53ff95cdb_w(2).png
 ---
