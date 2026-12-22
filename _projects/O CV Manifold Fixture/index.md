@@ -34,7 +34,7 @@ main-image: /55712123026_71b6940c48_w(1).png
 <!--42--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712321609/in/dateposted-public/" title="42in"><img src="https://live.staticflickr.com/65535/55712321609_0944fa281a_b.jpg" width="1024" height="260" alt="42in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <!--48--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712123031/in/dateposted-public/" title="48in"><img src="https://live.staticflickr.com/65535/55712123031_f1be5f6ce7_b.jpg" width="999" height="227" alt="48in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <!--60--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712249513/in/dateposted-public/" title="60in"><img src="https://live.staticflickr.com/65535/55712249513_044643a7da_b.jpg" width="1024" height="203" alt="60in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-<!--72-->[![72in](https://live.staticflickr.com/65535/55712533585_3d5e951323_b.jpg)](https://flic.kr/p/2sT8ieT "72in")[72in](https://flic.kr/p/2sT8ieT) by [Joseph Wahlstrom](https://www.flickr.com/photos/202895974@N04/), on Flickr
+<!--72-->[![72in](https://live.staticflickr.com/65535/55712533585_3d5e951323_b.jpg)](https://flic.kr/p/2sT8ieT "72in")
 
 <br><br>
 ### Design Considerations
