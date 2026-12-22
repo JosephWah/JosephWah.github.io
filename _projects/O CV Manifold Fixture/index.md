@@ -44,7 +44,7 @@ main-image: /55712123026_71b6940c48_w(1).png
 </div>
 
 <br><br>
-## **Finished Product**
+### **Finished Product**
 <span style="font-size: 18px">Given all of the design constraints and considerations we end up with the final manifold assembly jig. </span>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712727963/in/dateposted-public/" title="PXL_20260915_135519014"><img src="https://live.staticflickr.com/65535/55712727963_fa5717d93d_b.jpg" width="1024" height="771" alt="PXL_20260915_135519014"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55722908361/in/dateposted-public/" title="20261222_104700"><img src="https://live.staticflickr.com/65535/55722908361_b8a05d6bf4_b.jpg" width="1024" height="768" alt="20261222_104700"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
