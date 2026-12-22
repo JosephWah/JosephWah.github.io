@@ -15,7 +15,7 @@ main-image: /55712125041_f53ff95cdb_w(3).png
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712129726/in/dateposted-public/" title="Screenshot 2026-10-02 150659"><img src="https://live.staticflickr.com/65535/55712129726_6f3ff6167b_b.jpg" width="979" height="802" alt="Screenshot 2026-10-02 150659"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712323469/in/dateposted-public/" title="Screenshot 2026-10-02 150633"><img src="https://live.staticflickr.com/65535/55712323469_6bd2c0df8b_c.jpg" width="591" height="800" alt="Screenshot 2026-10-02 150633"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-<br><br>
+<br>
 <span style="font-size: 18px">The plan was to just replace the thin metal plates with some thick plastic ones while using some threaded inserts designed for plastic to bolt into them. The plastic blocks should have no problem lasting a long time and if one of the threaded inserts gets stripped then replacing them won't be expensive. Or if the inserts hollow out the counter-bored hole of the plastic block from spinning too much you can always cut out some more to thread on a nut.</span>
 
 <br><br>
