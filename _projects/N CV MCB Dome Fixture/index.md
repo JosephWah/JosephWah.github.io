@@ -13,12 +13,12 @@ main-image: /Screenshot 2026-12-17 133331.png
 ---
 
 ## Overview
-
-<span style="font-size: 18px">The domes at Crown Verity consist of two primary components, the inner and outer domes. The inner dome is a U shaped piece that slides onto the top of the grill and stays in place via a few pins. The outer dome is the part that swings up or down and is connected to the inner dome via two pivoting bolts that are basically just oversized shoulder bolts. There's also a couple spacers bolted onto the back of the inner dome that act as a hard stop for the outer dome so it doesn't rotate too far open. The assembly jig for the domes is designed to hold the outer dome in place and let you slide the inner dome in between it. By keeping the inner dome free it lets the user more easily align the pivot bolts between the outer and inner dome parts.</span>
+<div>
+<span style="font-size: 18px; display: block;">The domes at Crown Verity consist of two primary components, the inner and outer domes. The inner dome is a U shaped piece that slides onto the top of the grill and stays in place via a few pins. The outer dome is the part that swings up or down and is connected to the inner dome via two pivoting bolts that are basically just oversized shoulder bolts. There's also a couple spacers bolted onto the back of the inner dome that act as a hard stop for the outer dome so it doesn't rotate too far open. The assembly jig for the domes is designed to hold the outer dome in place and let you slide the inner dome in between it. By keeping the inner dome free it lets the user more easily align the pivot bolts between the outer and inner dome parts.</span>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55723370933/in/dateposted-public/" title="Picture2"><img src="https://live.staticflickr.com/65535/55723370933_6db16d06cc_w.jpg" width="400" height="344" alt="Picture2"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55723640715/in/dateposted-public/" title="Picture1"><img src="https://live.staticflickr.com/65535/55723640715_9fd5f45420_w.jpg" width="400" height="300" alt="Picture1"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55722259527/in/dateposted-public/" title="20261222_142858"><img src="https://live.staticflickr.com/65535/55722259527_8c2d651889_w.jpg" width="361" height="400" alt="20261222_142858"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-<span style="font-size: 18px">The problem with this fixture is that it wasn't designed particularly well in terms of longevity or ease of use so I redesigned it to fix its most glaring issues.
+<span style="font-size: 18px; display: block;">The problem with this fixture is that it wasn't designed particularly well in terms of longevity or ease of use so I redesigned it to fix its most glaring issues.</span></div>
 
 <br><br>
 ### **Design Considerations**
