@@ -18,5 +18,7 @@ main-image: /55712123026_71b6940c48_w(1).png
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712123061/in/dateposted-public/" title="42in lp"><img src="https://live.staticflickr.com/65535/55712123061_b0f2aba461_b.jpg" width="1024" height="251" alt="42in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 <br><br> 
-<span style="font-size: 18px">Two 30" manifolds.</span>
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55711139922/in/dateposted-public/" title="60in lp"><img src="https://live.staticflickr.com/65535/55711139922_ba95c9ff4b_b.jpg" width="1024" height="177" alt="60in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<div>
+<span style="font-size: 18px; display: block;">Two 30" manifolds.</span>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55711139922/in/dateposted-public/" title="60in lp" style="display: block;"><img src="https://live.staticflickr.com/65535/55711139922_ba95c9ff4b_b.jpg" width="1024" height="177" alt="60in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+</div>
