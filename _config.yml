@@ -15,10 +15,11 @@ title: Joseph's Portfolio # This is what shows up in the tab of the browser
 name: Joseph Wahlstrom
 headline: Mechanical Engineer based in Bowling Green, KY
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  I'm a detail oriented and innovative Mechanical Engineer specializing in 3D design,
-  prototyping, and hands-on problem solving, with six years of competitive robotics experience
-  and several engineering projects. Proven ability to design, build, and iterate under real-world
-  constraints and tight deadlines.
+  I'm a Mechanical Engineer specializing in 
+  CAD, fixture design, rapid prototyping, and hands-on problem solving. 
+  Backed by stainless steel fabrication and process engineering 
+  experience at Crown Verity, six years of VEX Robotics, and practical projects 
+  built under real-world constraints.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/IMG_20250523_140031-modified.png
@@ -26,7 +27,7 @@ profile_image: ./assets/images/profile-image/IMG_20250523_140031-modified.png
 
 # Link your resume
 # You can place your resume in assets/resume/{resume file.pdf} or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/1y2ml3gGK_vG2lrMf-Fn8W3ddYeUAJs3m/view?usp=sharing
+resume-url: https://drive.google.com/file/d/1vCGuIVptHUL1sEFenm5GhInDnnW52mln/view?usp=sharing
 
 
 # Set up external links - this will show up as small icons next to your name.   
