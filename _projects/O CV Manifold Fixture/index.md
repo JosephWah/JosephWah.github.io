@@ -17,8 +17,21 @@ main-image: /55712123026_71b6940c48_w(1).png
 <span style="font-size: 18px">It can accommodate two 24" manifolds.</span>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712123061/in/dateposted-public/" title="42in lp"><img src="https://live.staticflickr.com/65535/55712123061_b0f2aba461_b.jpg" width="1024" height="251" alt="42in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-<br><br> 
+<br>
 <div>
 <span style="font-size: 18px; display: block;">Two 30" manifolds.</span>
 <a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55711139922/in/dateposted-public/" title="60in lp" style="display: block;"><img src="https://live.staticflickr.com/65535/55711139922_ba95c9ff4b_b.jpg" width="1024" height="177" alt="60in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 </div>
+
+<br>
+<div>
+<span style="font-size: 18px; display: block;">Two 36" manifolds.</span>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712321569/in/dateposted-public/" title="72in lp" style="display: block;"><img src="https://live.staticflickr.com/65535/55712321569_2e37db6b5d_b.jpg" width="1024" height="154" alt="72in lp"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+</div>
+
+<br>
+<span style="font-size: 18px; display: block;">And singles of the 42, 48, 60, and 72 inch manifold.</span>
+<!--42--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712321609/in/dateposted-public/" title="42in"><img src="https://live.staticflickr.com/65535/55712321609_0944fa281a_b.jpg" width="1024" height="260" alt="42in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<!--48--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712123031/in/dateposted-public/" title="48in"><img src="https://live.staticflickr.com/65535/55712123031_f1be5f6ce7_b.jpg" width="999" height="227" alt="48in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<!--60--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712249513/in/dateposted-public/" title="60in"><img src="https://live.staticflickr.com/65535/55712249513_044643a7da_b.jpg" width="1024" height="203" alt="60in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<!--72--><a data-flickr-embed="true" href="https://www.flickr.com/photos/202895974@N04/55712533585/in/dateposted-public/" title="72in"><img src="https://live.staticflickr.com/65535/55712533585_3d5e951323_b.jpg" width="1024" height="146" alt="72in"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
